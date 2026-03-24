@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chowhati Boys</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h1>Chowhati Boys</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#members">Members</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#join">Join</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section">
+  <h2>Welcome to Chowhati Boys</h2>
+  <p>A strong brotherhood, style, fun & power 💯</p>
+</section>
+
+<!-- MEMBERS -->
+<section id="members" class="section">
+  <h2>Our Members</h2>
+  <div class="cards">
+
+    <div class="card">Pritam</div>
+    <div class="card">Nayan</div>
+    <div class="card">Deep</div>
+    <div class="card">Nondu</div>
+    <div class="card">Dev</div>
+    <div class="card">Ghontu</div>
+    <div class="card">Baban</div>
+    <div class="card">Vokto</div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://picsum.photos/300/200?1">
+    <img src="https://picsum.photos/300/200?2">
+    <img src="https://picsum.photos/300/200?3">
+  </div>
+</section>
+
+<!-- JOIN FORM -->
+<section id="join" class="section">
+  <h2>Join Us</h2>
+  <form onsubmit="joinGroup(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <button type="submit">Join Now</button>
+  </form>
+  <p id="msg"></p>
+</section>
+
+<footer>
+  <p>© 2026 Chowhati Boys</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
